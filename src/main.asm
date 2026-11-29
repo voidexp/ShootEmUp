@@ -244,6 +244,9 @@ main:
             sta ptr1 + 1            ; ptr1 hi = tick() hi
             call_ptr ptr1           ; call the tick() subroutine pointed to by ptr1
 
+            ;
+            ; Draw the sprite frame data to shadow OAM
+            ;
             jsr draw_sprites
 
             ;

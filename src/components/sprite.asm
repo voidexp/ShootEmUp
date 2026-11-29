@@ -125,7 +125,8 @@ tile_offsets: .byte 0, 8, 16, 24
 
             ldy #Sprite::anim + 1   ; load animation addr hi offset to Y
             lda (ptr1),y            ; load hi addr part
-            beq @skip               ; skip this sprite if hi addr part is null
+            beq @skip               ; skip this sprite if hi addr part is null;
+                                    ; WARNING: sprites must not be in zeropage!
             sta ptr3 + 1            ; store to ptr3 hi byte
             dey                     ; lo offset
             lda (ptr1),y            ; load lo addr part
@@ -194,7 +195,7 @@ tile_offsets: .byte 0, 8, 16, 24
 ; Draw an animation frame.
 ;
 ; Parameters:
-;   x       - current OAM offset
+;   x      - current OAM offset
 ;   var2   - frame size
 ;   var5   - X position
 ;   var6   - Y position
@@ -249,7 +250,7 @@ tile_offsets: .byte 0, 8, 16, 24
 ; Draw a single sprite tile.
 ;
 ; Parameters:
-;   x       - OAM offset
+;   x      - OAM offset
 ;   var1   - X offset
 ;   var2   - Y offset
 ;   var3   - row tile ID offset
@@ -258,7 +259,7 @@ tile_offsets: .byte 0, 8, 16, 24
 ;   var7   - starting tile ID
 ;   var8   - attributes
 ; Returns:
-;   x       - updated OAM offset
+;   x      - updated OAM offset
 ;
 ; TODO: move offset calculation to draw_frame?
 ;

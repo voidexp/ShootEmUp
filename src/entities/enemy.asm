@@ -57,9 +57,9 @@ ufo2_anim:
 ; address.
 ;
 .proc spawn_enemy
-            lda #<octi_anim         ; point ptr1 to octi_anim
+            lda #<ufo_anim          ; point ptr1 to octi_anim
             sta ptr1
-            lda #>octi_anim
+            lda #>ufo_anim
             sta ptr1 + 1
 
             jsr create_sprite       ; create a sprite for the enemy, address is in ptr2
