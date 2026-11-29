@@ -1,8 +1,8 @@
 {{ preamble }}
 ;
-; iNES header for the emulators.
+; NES 2.0 header (16 bytes); see https://www.nesdev.org/wiki/NES_2.0
 ;
-.segment "INES"
+.segment "NES"
     .byte "NES",$1A  ; Magic signature
     .byte $01        ; PRG ROM size in 16384 byte units
     .byte $01        ; CHR ROM size in 8192 byte units

@@ -5,6 +5,7 @@ PYTEST := $(PWD)/.venv/bin/pytest
 BMP2CHR := $(PY) $(PWD)/tools/bmp2chr.py
 LVL2BIN := $(PY) $(PWD)/tools/lvl2bin.py
 GENROM := $(PY) $(PWD)/tools/genrom.py
+MESEN := Mesen
 
 export AS
 export LD
@@ -37,3 +38,6 @@ clean:
 
 test:
 	$(PYTEST)
+
+run: game.nes
+	$(MESEN) game.nes
