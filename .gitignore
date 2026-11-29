@@ -1,9 +1,10 @@
+*.bin
+*.chr
 *.nes
 *.o
+.helix
+.tup
 .venv
 .vscode
 __pycache__
-.tup
-*.chr
-*.bin
 src/rom.asm
