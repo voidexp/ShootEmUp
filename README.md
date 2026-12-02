@@ -1,7 +1,8 @@
 Shoot 'Em Up!
 =============
-![screenshot](screenshot_01.png)
 The most boring space shooter for the Nintendo Entertainment System.
+
+![screenshot](screenshot_01.png)
 
 # Prerequisites
 
